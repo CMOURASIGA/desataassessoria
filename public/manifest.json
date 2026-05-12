@@ -1,0 +1,21 @@
+{
+  "name": "Painel Atendimento Desata",
+  "short_name": "Desata API",
+  "description": "Dashboard de atendimento via WhatsApp API para a Desata Assessoria.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#123456",
+  "theme_color": "#123456",
+  "icons": [
+    {
+      "src": "https://imgur.com/RcNSnlE.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://imgur.com/RcNSnlE.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Painel Atendimento Desata",
+  "description": "Dashboard de atendimento via WhatsApp API para a Desata Assessoria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
